@@ -33,29 +33,31 @@ Senior C#/.NET Software Engineer and Team Lead, 18 years in .NET, mostly on soft
 
 ## Experience
 
-### Software Developer / Team Lead, ParcVu Systems (Remote) | 2024 to Present
+### Senior Software Engineer / Team Lead, ParcVu Systems (Remote) | 2024 to Present
 - Lead a team of 4 building a .NET 9 Blazor platform used by more than 75 UK holiday park operators; revived a stalled project and shipped its first release with CI/CD delivering every 2 weeks.
 - Wrote the large majority of the integration with a major European hospitality platform, including the invoice and ledger-account layer that maps posting rows, with their VAT rates and nominal codes, into the partner's accounting model.
 - Work across the accounting core: double-entry ledgers, nominal codes, invoicing, statements, cash matching and UK VAT under the statutory apportionment schemes.
 - Delivered a gRPC + IdentityServer4 OAuth migration and introduced an AI-assisted development workflow with Claude Code.
 
-### Software Developer, Forensic Analytics (Remote) | 2021 to 2024
+### Software Engineer, Forensic Analytics (Remote) | 2021 to 2024
 - Built and optimised analytical software used by most UK Police forces and several international law-enforcement agencies.
 - Cut core data import from several hours to under 5 minutes on a one-million-row dataset, unblocking a launch after 5 years in development.
+- Removed a quadratic id-matching step from the filter shared by every screen by making it generic over an interface, and put two 150-column event views behind one interface so analytics queries were written once, not twice.
 - Migrated .NET Framework 4.6 to .NET 5, re-architected the application and database to UTC, and raised automated test coverage.
 
-### Software Developer, ParcVu Systems | 2014 to 2021
+### Software Engineer, ParcVu Systems | 2014 to 2021
 - Led the company's first move from desktop to web: chose Blazor and built the reusable framework the team still builds on. Reused the existing backend rather than copying it, so the accounting and VAT code stayed one shared implementation serving both the desktop and the web front end.
 - Delivered multiple integrations: Salesforce (the largest), SagePay Cloud payments via REST, and a Zonal EPOS integration (REST and SOAP).
+- Built a data take-on tool (WPF, later moved into the Blazor platform) that replaced a developer-run SQL script: it validates customers' Excel or CSV data row by row, so support or the customer can load it without a developer.
 - Managed an 80GB post-merger database reconciliation across 10 years of divergent schema; became secondary product owner.
 
-### Software Developer, Potts Mullarkey | 2011 to 2013
+### Software Engineer, Potts Mullarkey | 2011 to 2013
 - Designed a credit-card processing system integrating two major payment gateways for card-not-present and Chip & PIN payments.
 
 ### Software Engineer, Remsdaq | 2010 to 2011 & 2013 to 2014
-- Developed a WPF security & access-control platform (CCTV, intruder detection, access control); integrated multiple third-party video systems, delivered ONVIF camera-discovery R&D and a SALTO integration over a custom TCP protocol.
+- Developed a WPF security & access-control platform (CCTV, intruder detection, access control); integrated multiple third-party video systems, delivered ONVIF camera-discovery R&D and a SALTO integration over a custom TCP protocol, built on a transactional outbox with Service Broker and MSMQ notifications and replay of missed changes (at-least-once delivery, with messages safe to resend). Also worked on LDI, a mixed native C++ and C++/CLI terminal-polling application, including part of its move to a newer Visual C++ toolset.
 
-### Application Developer, Triangle Software | 2008 to 2010
+### Software Engineer, Triangle Software | 2008 to 2010
 - Turned around several failing projects; rebuilt a VB6 system handling £1M+ per week in BACS transfers, and cut a transport-industry printing job from days to seconds.
 
 ---
